@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<GameConfig>
+	<MaxX>100</MaxX>
+	<MaxY>100</MaxY>
+	<Difficulty>Normal</Difficulty>
+</GameConfig>
